@@ -1,0 +1,1 @@
+# typescript-mapped-types-guide
